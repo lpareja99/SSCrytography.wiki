@@ -1,14 +1,18 @@
 # Table of Contents
-1. [Integers Modulo n](#integer-modulo-n)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+* [Integers Modulo n](#integer-modulo-n)
+   - [Pseudorandom number generator](#pseudo-rand-gen)
+       * [Notes]
+       * [Exercises]
+   - [Number Theoretic Practicalities]
+
+
+***
 
 # SSCrytography
 Collection of exercises, files, and notes from SS Math Cryptography
 
-## Integers Modulo n
-### Pseudorandom number generator
+## Integers Modulo n <a name="integer-modulo-n"></a>
+### Pseudorandom number generator <a name="pseudo-rand-gen"></a>
 > Numbers used on the exercises as a: 123456789, 
 * Linear Congruence Generator (lcg).
 * Random analysis using Chi-squared distribution.
