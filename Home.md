@@ -16,7 +16,7 @@ Collection of exercises, files, and notes from SS Math Cryptography
 > Numbers used on the exercises as a: 123456789, 
 * Linear Congruence Generator (lcg).
  - [Exercise 1- 4](../blob/main/pseudo_rand_genera/lcg_exercises.py)
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
+
 * Random analysis using Chi-squared distribution.
    - Chi-Square
    - Chi-Square on Chi-Square
