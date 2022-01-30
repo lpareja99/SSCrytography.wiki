@@ -2,7 +2,7 @@
 * [Integers Modulo n](#integer-modulo-n)
    - [Pseudorandom number generator](#pseudo-rand-gen)
        * [Notes](#pseudo-rand-gen)
-       *[Exercises]
+       * [Linear Congruence Generator Exercises](#exercises)
    - [Number Theoretic Practicalities]
 
 
@@ -14,7 +14,7 @@ Collection of exercises, files, and notes from SS Math Cryptography
 ## Integers Modulo n <a name="integer-modulo-n"></a>
 ### Pseudorandom number generator <a name="pseudo-rand-gen"></a>
 > Numbers used on the exercises as a: 123456789, 
-* Linear Congruence Generator (lcg).
+* Linear Congruence Generator (lcg).<a name="exercises"></a>
    - [Exercise 1- 4](../blob/main/pseudo_rand_genera/lcg_exercises.py)
 
 * Random analysis using Chi-squared distribution.
